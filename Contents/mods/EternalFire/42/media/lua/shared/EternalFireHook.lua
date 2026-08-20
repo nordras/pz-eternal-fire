@@ -8,7 +8,7 @@ require "TimedActions/ISBBQAddFuel"
 require "EternalFireCore"
 
 if not ISBBQAddFuel or not ISBBQAddFuel.complete then
-    print("[EternalFire] ISBBQAddFuel:complete nao encontrado - aparelhos nao serao registrados.")
+    print("[EternalFire] ISBBQAddFuel:complete not found - appliances will not be registered.")
     return
 end
 

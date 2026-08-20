@@ -66,4 +66,4 @@ end
 
 Events.EveryOneMinute.Add(restoreAppliances)
 
-print("[EternalFire] churrasqueiras e lareiras: restauracao ativa")
+print("[EternalFire] barbecues and fireplaces: fuel restoration active")

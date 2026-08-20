@@ -14,7 +14,7 @@ require "EternalFireCore"
 
 -- Fail loudly rather than silently doing nothing if the vanilla API moves.
 if not SCampfireSystem or not SCampfireSystem.lowerFuelAmount then
-    print("[EternalFire] SCampfireSystem:lowerFuelAmount nao encontrado - fogueiras nao afetadas.")
+    print("[EternalFire] SCampfireSystem:lowerFuelAmount not found - campfires left untouched.")
     return
 end
 
@@ -42,4 +42,4 @@ function SCampfireSystem:lowerFuelAmount()
     end
 end
 
-print("[EternalFire] fogueiras: patch aplicado em SCampfireSystem:lowerFuelAmount")
+print("[EternalFire] campfires: patched SCampfireSystem:lowerFuelAmount")

@@ -1,0 +1,9 @@
+{
+    "Sandbox_EternalFire": "Fogo Eterno",
+    "Sandbox_EternalFire.Campfires": "Fogueiras nunca se apagam",
+    "Sandbox_EternalFire.Campfires_tooltip": "Enquanto uma fogueira tiver combustível, esse combustível nunca é consumido.",
+    "Sandbox_EternalFire.Barbecues": "Churrasqueiras e lareiras nunca se apagam",
+    "Sandbox_EternalFire.Barbecues_tooltip": "Aplica a mesma regra a churrasqueiras e lareiras que já receberam combustível.",
+    "Sandbox_EternalFire.MinFuelHours": "Combustível mínimo necessário (horas)",
+    "Sandbox_EternalFire.MinFuelHours_tooltip": "A fogueira só se torna eterna ao conter pelo menos esta quantidade de combustível. O valor 0 aceita qualquer quantidade."
+}

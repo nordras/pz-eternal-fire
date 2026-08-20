@@ -22,6 +22,28 @@ Setting a minimum is the interesting knob: at `2`, a handful of twigs still burn
 
 ---
 
+## Languages
+
+| Language | Code |
+|---|---|
+| English | `EN` |
+| Português (Brasil) | `PTBR` |
+| Português (Portugal) | `PT` |
+| Español | `ES` |
+| Español (México) | `ES_MX` |
+| Español (Chile) | `ES_CL` |
+
+Regional variants are not simple copies: Build 42 ships a complete file set per
+locale rather than falling back to the parent language, so each one is worded for
+its own region. A barbecue is a *grelhador* in Portugal, an *asador* in Mexico and
+a *parrilla* in Chile.
+
+Translations live in `Contents/mods/EternalFire/42/media/lua/shared/Translate/<CODE>/Sandbox.json`.
+Pull requests adding a language are welcome; copy the `EN` file and keep the same
+seven keys.
+
+---
+
 ## Install
 
 **Steam Workshop** — subscribe, then enable *Eternal Fire* in the Mods menu.
@@ -89,7 +111,7 @@ EternalFire/
                     ├── shared/
                     │   ├── EternalFireCore.lua        config, registry, lookup
                     │   ├── EternalFireHook.lua        registers devices on fuelling
-                    │   └── Translate/EN/Sandbox.json
+                    │   └── Translate/<CODE>/Sandbox.json
                     └── server/
                         ├── EternalFireCampfire.lua    strategy A
                         └── EternalFireAppliances.lua  strategy B

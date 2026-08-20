@@ -8,6 +8,5 @@ desktop.ini
 .idea/
 *.swp
 
-# Project Zomboid writes this on first upload; keep it out of history
-# (workshop.txt itself IS tracked - only local build junk is ignored)
+# Local backups
 *.bak

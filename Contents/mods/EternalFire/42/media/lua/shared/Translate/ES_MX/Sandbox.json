@@ -1,0 +1,9 @@
+{
+    "Sandbox_EternalFire": "Fuego Eterno",
+    "Sandbox_EternalFire.Campfires": "Las fogatas nunca se apagan",
+    "Sandbox_EternalFire.Campfires_tooltip": "Mientras una fogata tenga combustible, ese combustible nunca se consume.",
+    "Sandbox_EternalFire.Barbecues": "Los asadores y chimeneas nunca se apagan",
+    "Sandbox_EternalFire.Barbecues_tooltip": "Aplica la misma regla a asadores y chimeneas que ya han recibido combustible.",
+    "Sandbox_EternalFire.MinFuelHours": "Combustible mínimo requerido (horas)",
+    "Sandbox_EternalFire.MinFuelHours_tooltip": "Una fogata solo se vuelve eterna al contener al menos esta cantidad de combustible. El valor 0 acepta cualquier cantidad."
+}
