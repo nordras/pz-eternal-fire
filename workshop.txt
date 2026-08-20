@@ -1,5 +1,5 @@
 version=1
-id=
+id=3786687852
 title=Eternal Fire
 description=Fires you have fuelled never burn out.
 description=
@@ -22,5 +22,5 @@ description=[*]Safe to add to an existing save, and safe to remove: without the 
 description=[*]Generators are not covered because the game already handles them. Set [b]Generator Fuel Consumption[/b] to 0 in Sandbox Options for the same effect.
 description=[*]Tested in singleplayer. Multiplayer should work but has not been verified.
 description=[/list]
-tags=Build 42;QoL;Balance;Misc
+tags=Build 42;Balance;Misc;QoL
 visibility=public
