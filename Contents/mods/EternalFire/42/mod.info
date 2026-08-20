@@ -1,0 +1,13 @@
+name=Eternal Fire
+id=EternalFire
+poster=poster.png
+description=Fires you have fuelled never burn out.
+description=<BR>
+description=Campfires, barbecues and fireplaces stop consuming their fuel, so a
+description=fire you have fed keeps burning. An empty fire behaves exactly like vanilla,
+description=so you still have to gather wood and light it in the first place.
+description=<BR>
+description=Every part can be toggled in the Sandbox options.
+description=<BR>
+description=<I>Note: I made this mod cause mods that reduce weight of firewood will make it burn for less than an hour on game time</I>
+author=Nordras

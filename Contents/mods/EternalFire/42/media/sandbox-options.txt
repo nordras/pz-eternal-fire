@@ -1,0 +1,16 @@
+VERSION = 1,
+
+option EternalFire.Campfires = {
+    type = boolean, default = true,
+    page = EternalFire, translation = EternalFire.Campfires,
+}
+
+option EternalFire.Barbecues = {
+    type = boolean, default = true,
+    page = EternalFire, translation = EternalFire.Barbecues,
+}
+
+option EternalFire.MinFuelHours = {
+    type = double, min = 0.0, max = 24.0, default = 0.0,
+    page = EternalFire, translation = EternalFire.MinFuelHours,
+}

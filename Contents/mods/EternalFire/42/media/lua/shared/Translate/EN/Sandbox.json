@@ -1,0 +1,9 @@
+{
+    "Sandbox_EternalFire": "Eternal Fire",
+    "Sandbox_EternalFire.Campfires": "Campfires never burn out",
+    "Sandbox_EternalFire.Campfires_tooltip": "While a campfire holds fuel, that fuel is never spent.",
+    "Sandbox_EternalFire.Barbecues": "Barbecues and fireplaces never burn out",
+    "Sandbox_EternalFire.Barbecues_tooltip": "Applies the same rule to barbecues and fireplaces you have added fuel to.",
+    "Sandbox_EternalFire.MinFuelHours": "Minimum fuel required (hours)",
+    "Sandbox_EternalFire.MinFuelHours_tooltip": "A fire only becomes eternal once it holds at least this much fuel. Set to 0 to accept any amount."
+}
